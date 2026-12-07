@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/aprakash/Documents/projects/LearningGraphicsAgain/build/cmake_install.cmake",
+		"/home/aprakash/Documents/projects/LearningGraphicsAgain/build/glfw/cmake_install.cmake",
+		"/home/aprakash/Documents/projects/LearningGraphicsAgain/build/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
