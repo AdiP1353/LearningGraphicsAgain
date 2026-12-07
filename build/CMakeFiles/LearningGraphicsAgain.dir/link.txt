@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/LearningGraphicsAgain.dir/link.d CMakeFiles/LearningGraphicsAgain.dir/src/main.cpp.o -o LearningGraphicsAgain  glfw/src/libglfw3.a /usr/lib/librt.a -lm -ldl /usr/lib/libGLX.so /usr/lib/libOpenGL.so
